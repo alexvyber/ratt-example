@@ -1,0 +1,9 @@
+#![targets("x86_64-linux")]
+
+/// Includes the lower bound and excludes the upper bound.
+#[total]
+pub fn contains(start: u64, end: u64, value: u64) -> bool
+    ensures { result ≡ (leb start value && ltb value end) }
+{
+    value >= start && value < end
+}
