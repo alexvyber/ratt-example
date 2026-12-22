@@ -1,6 +1,6 @@
 [package]
 name = "ratt_example"
-version = "0.1.1"
+version = "0.1.2"
 kind = "lib"
 description = "Check whether a value falls inside a half-open interval."
 license = "MIT"
